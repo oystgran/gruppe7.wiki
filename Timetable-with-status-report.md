@@ -64,6 +64,8 @@
 |   Begynne å skrive forprosjektsrapport  |  Arbeid  | |
 |   **SUM**   |  -  | **0**  |
 
+### Sprint review uke 2 & 3
+
 ## Uke 4
 
 **Øystein**
