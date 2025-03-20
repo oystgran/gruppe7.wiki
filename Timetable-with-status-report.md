@@ -23,7 +23,7 @@
 | 21               | 19.05-25.05 | 0       | 0      | 0                |
 | **Sum antall timer** |             | 21      | 56     | -                |
 
-# Uke 2
+## Uke 2
 
 **Øystein**
 | Aktivitet              | Kategori | Timer |
