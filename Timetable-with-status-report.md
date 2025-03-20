@@ -1,6 +1,6 @@
 # Uke 2
 
-## Øystein
+**Øystein**
 | Aktivitet              | Kategori | Timer |
 | :---------------- | :------: | ----: |
 | Test        |   Test   | Test |
@@ -8,7 +8,7 @@
 |     |    | |
 |  **SUM**   |  -  | **0**  |
 
-## Henrik
+**Henrik**
 | Aktivitet              | Kategori | Timer |
 | :---------------- | :------: | ----: |
 | Test        |   Test   | Test |
@@ -18,7 +18,7 @@
 
 
 # Uke 3
-## Øystein
+**Øystein**
 | Aktivitet              | Kategori | Timer |
 | :---------------- | :------: | ----: |
 | Test        |   Test   | Test |
@@ -26,7 +26,7 @@
 |     |    | |
 |  **SUM**   |  -  | **0**  |
 
-## Henrik
+**Henrik**
 | Aktivitet              | Kategori | Timer |
 | :---------------- | :------: | ----: |
 | Test        |   Test   | Test |
