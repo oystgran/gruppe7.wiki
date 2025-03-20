@@ -28,35 +28,40 @@
 **Øystein**
 | Aktivitet              | Kategori | Timer |
 | :---------------- | :------: | ----: |
-| Test        |   Test   | Test |
-|     |    | |
-|     |    | |
-|  **SUM**   |  -  | **0**  |
+| Første møte med gruppemedlem      |   Møte   | 3 |
+|   Møte med veileder  |    Møte   |     1     |
+|  Gjennomgang av rammeverk   |    Kurs     | 2 |
+|  **SUM**   |  -  | **6**  |
 
 **Henrik**
 | Aktivitet              | Kategori | Timer |
 | :---------------- | :------: | ----: |
-| Test        |   Test   | Test |
-|     |    | |
-|     |    | |
-|   **SUM**   |  -  | **0**  |
+| Første møte med gruppemedlem  |   Møte   | 3 |
+|    Møte med veileder  |  Møte  | 1 |
+|   **SUM**   |  -  | **4**  |
 
 
 # Uke 3
 **Øystein**
 | Aktivitet              | Kategori | Timer |
 | :---------------- | :------: | ----: |
-| Test        |   Test   | Test |
-|     |    | |
-|     |    | |
+| Planlegging av gjennomføring av prosjekt |   Planlegging   | 2 |
+|   Wireframes  |  Arbeid  | 5 |
+|   Gjennomgang rammeverk  |  Kurs  | |
+|  Forprosjektplan   |  Arbeid  | |
+|  Skrive gruppeavtale   | Arbeid   | |
+|   Begynne å skrive forprosjektsrapport  |  Arbeid  | |
 |  **SUM**   |  -  | **0**  |
 
 **Henrik**
 | Aktivitet              | Kategori | Timer |
 | :---------------- | :------: | ----: |
-| Test        |   Test   | Test |
-|     |    | |
-|     |    | |
+| Planlegging av gjennomføring av prosjekt |   Planlegging   | 2 |
+|   Wireframes  |  Arbeid  | 5 |
+|   Gjennomgang rammeverk  |  Kurs  | |
+|  Forprosjektplan   |  Arbeid  | |
+|  Skrive gruppeavtale   | Arbeid   | |
+|   Begynne å skrive forprosjektsrapport  |  Arbeid  | |
 |   **SUM**   |  -  | **0**  |
 
 # Uke 4
@@ -154,10 +159,11 @@
 **Øystein**
 | Aktivitet              | Kategori | Timer |
 | :---------------- | :------: | ----: |
-| Test        |   Test   | Test |
-|     |    | |
-|     |    | |
-|  **SUM**   |  -  | **0**  |
+| Bugfixing        |   koding   | 3 |
+|  Arkiv component   |  Koding  | 4|
+|  Research av Element plus   |  Research  |2 |
+|  Research av ShadCn   |  Research  |5 |
+|  **SUM**   |  -  | **14**  |
 
 **Henrik**
 | Aktivitet              | Kategori | Timer |
@@ -172,18 +178,19 @@
 **Øystein**
 | Aktivitet              | Kategori | Timer |
 | :---------------- | :------: | ----: |
-| Test        |   Test   | Test |
-|     |    | |
-|     |    | |
-|  **SUM**   |  -  | **0**  |
+| Installering av firebase        |   Koding   | 2 |
+|   Justering av tabell  |  Koding  |1 |
+|   Research av AG-Grid og firebase  | Research   | 1|
+|   Dokumentering av arbeid  |  Dokumentering  | 1|
+|  **SUM**   |  -  | **5**  |
 
 **Henrik**
 | Aktivitet              | Kategori | Timer |
 | :---------------- | :------: | ----: |
-| Test        |   Test   | Test |
-|     |    | |
-|     |    | |
-|   **SUM**   |  -  | **0**  |
+| Installering av firebase        |   Koding   | 2 |
+|  Research av firebase og element plus   |  Research  |2 |
+|   Programmering  |  Koding  |3 |
+|   **SUM**   |  -  | **7**  |
 
 # Uke 11
 
