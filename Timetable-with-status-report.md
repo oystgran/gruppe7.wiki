@@ -41,7 +41,7 @@
 |   **SUM**   |  -  | **4**  |
 
 
-# Uke 3
+## Uke 3
 **Øystein**
 | Aktivitet              | Kategori | Timer |
 | :---------------- | :------: | ----: |
@@ -64,7 +64,7 @@
 |   Begynne å skrive forprosjektsrapport  |  Arbeid  | |
 |   **SUM**   |  -  | **0**  |
 
-# Uke 4
+## Uke 4
 
 **Øystein**
 | Aktivitet              | Kategori | Timer |
@@ -82,7 +82,7 @@
 |     |    | |
 |   **SUM**   |  -  | **0**  |
 
-# Uke 5
+## Uke 5
 
 **Øystein**
 | Aktivitet              | Kategori | Timer |
@@ -100,7 +100,7 @@
 |     |    | |
 |   **SUM**   |  -  | **0**  |
 
-# Uke 6
+## Uke 6
 
 **Øystein**
 | Aktivitet              | Kategori | Timer |
@@ -118,7 +118,7 @@
 |     |    | |
 |   **SUM**   |  -  | **0**  |
 
-# Uke 7
+## Uke 7
 
 **Øystein**
 | Aktivitet              | Kategori | Timer |
@@ -136,7 +136,7 @@
 |     |    | |
 |   **SUM**   |  -  | **0**  |
 
-# Uke 8
+## Uke 8
 
 **Øystein**
 | Aktivitet              | Kategori | Timer |
@@ -154,7 +154,7 @@
 |     |    | |
 |   **SUM**   |  -  | **0**  |
 
-# Uke 9
+## Uke 9
 
 **Øystein**
 | Aktivitet              | Kategori | Timer |
@@ -173,7 +173,7 @@
 |     |    | |
 |   **SUM**   |  -  | **0**  |
 
-# Uke 10
+## Uke 10
 
 **Øystein**
 | Aktivitet              | Kategori | Timer |
@@ -192,7 +192,7 @@
 |   Programmering  |  Koding  |3 |
 |   **SUM**   |  -  | **7**  |
 
-# Uke 11
+## Uke 11
 
 **Øystein**
 | Aktivitet              | Kategori | Timer |
@@ -210,7 +210,7 @@
 |     |    | |
 |   **SUM**   |  -  | **0**  |
 
-# Uke 12
+## Uke 12
 
 **Øystein**
 | Aktivitet              | Kategori | Timer |
@@ -228,7 +228,7 @@
 |     |    | |
 |   **SUM**   |  -  | **0**  |
 
-# Uke 13
+## Uke 13
 
 **Øystein**
 | Aktivitet              | Kategori | Timer |
@@ -246,7 +246,7 @@
 |     |    | |
 |   **SUM**   |  -  | **0**  |
 
-# Uke 14
+## Uke 14
 
 **Øystein**
 | Aktivitet              | Kategori | Timer |
@@ -264,7 +264,7 @@
 |     |    | |
 |   **SUM**   |  -  | **0**  |
 
-# Uke 15
+## Uke 15
 
 **Øystein**
 | Aktivitet              | Kategori | Timer |
@@ -282,7 +282,7 @@
 |     |    | |
 |   **SUM**   |  -  | **0**  |
 
-# Uke 16
+## Uke 16
 
 **Øystein**
 | Aktivitet              | Kategori | Timer |
@@ -300,7 +300,7 @@
 |     |    | |
 |   **SUM**   |  -  | **0**  |
 
-# Uke 17
+## Uke 17
 
 **Øystein**
 | Aktivitet              | Kategori | Timer |
@@ -318,7 +318,7 @@
 |     |    | |
 |   **SUM**   |  -  | **0**  |
 
-# Uke 18
+## Uke 18
 
 **Øystein**
 | Aktivitet              | Kategori | Timer |
@@ -336,7 +336,7 @@
 |     |    | |
 |   **SUM**   |  -  | **0**  |
 
-# Uke 19
+## Uke 19
 
 **Øystein**
 | Aktivitet              | Kategori | Timer |
@@ -354,7 +354,7 @@
 |     |    | |
 |   **SUM**   |  -  | **0**  |
 
-# Uke 20
+## Uke 20
 
 **Øystein**
 | Aktivitet              | Kategori | Timer |
@@ -372,7 +372,7 @@
 |     |    | |
 |   **SUM**   |  -  | **0**  |
 
-# Uke 21
+## Uke 21
 
 **Øystein**
 | Aktivitet              | Kategori | Timer |
