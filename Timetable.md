@@ -2,15 +2,15 @@
 | Ukenummer        | Dato        | Øystein | Henrik | Sum timer pr uke |
 | ---------------- | ----------- | ------- | ------ | ---------------- |
 | 2                | 06.01-12.01 | 6       | 4      | 10               |
-| 3                | 13.01-19.01 | 10      | 10     | 20               |
-| 4                | 20.01-26.01 | 0       | 0      | 0                |
-| 5                | 27.01-02.02 | 0       | 0      | 0                |
-| 6                | 03.02-09.02 | 0       | 0      | 0                |
-| 7                | 10.02-16.02 | 0       | 0      | 0                |
-| 8                | 17.02-23.02 | 0       | 0      | 0                |
-| 9                | 24.02-02.03 | 14      | 0      | 14               |
-| 10               | 03.03-09.03 | 5       | 7      | 12               |
-| 11               | 10.03-16.03 | 0       | 0      | 0                |
+| 3                | 13.01-19.01 | 12      | 12     | 24               |
+| 4                | 20.01-26.01 | 9       | 8      | 17                |
+| 5                | 27.01-02.02 | 10       | 11    | 21                |
+| 6                | 03.02-09.02 | 12       | 10    | 22                |
+| 7                | 10.02-16.02 | 10       | 10    | 20                |
+| 8                | 17.02-23.02 | 12       | 11      | 23                |
+| 9                | 24.02-02.03 | 14      | 10      | 24               |
+| 10               | 03.03-09.03 | 13       | 16      | 29               |
+| 11               | 10.03-16.03 | 7       | 7      | 14                |
 | 12               | 17.03-23.03 | 0       | 0      | 0                |
 | 13               | 24.03-30.03 | 0       | 0      | 0                |
 | 14               | 31.03-06.04 | 0       | 0      | 0                |
@@ -47,10 +47,10 @@
 | :---------------- | :------: | ----: |
 | Planlegging av gjennomføring av prosjekt |   Planlegging   | 2 |
 |   Wireframes  |  Arbeid  | 5 |
-|   Gjennomgang rammeverk  |  Kurs  | |
-|  Forprosjektplan   |  Arbeid  | |
-|  Skrive gruppeavtale   | Arbeid   | |
-|   Begynne å skrive forprosjektsrapport  |  Arbeid  | |
+|   Gjennomgang rammeverk  |  Kurs  | 2 |
+|  Forprosjektplan   |  Arbeid  | 1 |
+|  Skrive gruppeavtale   | Arbeid   | 1 |
+|   Begynne å skrive forprosjektsrapport  |  Arbeid  | 1 |
 |  **SUM**   |  -  | **0**  |
 
 **Henrik**
@@ -58,101 +58,93 @@
 | :---------------- | :------: | ----: |
 | Planlegging av gjennomføring av prosjekt |   Planlegging   | 2 |
 |   Wireframes  |  Arbeid  | 5 |
-|   Gjennomgang rammeverk  |  Kurs  | |
-|  Forprosjektplan   |  Arbeid  | |
+|   Gjennomgang rammeverk  |  Kurs  | 2|
+|  Forprosjektplan   |  Arbeid  | 1|
 |  Skrive gruppeavtale   | Arbeid   | |
-|   Begynne å skrive forprosjektsrapport  |  Arbeid  | |
-|   **SUM**   |  -  | **0**  |
+|   Begynne å skrive forprosjektsrapport  |  Arbeid  |1 |
+|   **SUM**   |  -  | **12**  |
 
 ## Uke 4
 
 **Øystein**
 | Aktivitet              | Kategori | Timer |
 | :---------------- | :------: | ----: |
-| Test        |   Test   | Test |
-|     |    | |
-|     |    | |
-|  **SUM**   |  -  | **0**  |
+| Møte med oppdragsgiver       |   Møte   | 3 |
+|   Ferdigstille dokumenter til møte  |  Arbeid  | 2 |
+|   Dokumentering  |  Dokumentasjon | 4 |
+|  **SUM**   |  -  | **9**  |
 
 **Henrik**
 | Aktivitet              | Kategori | Timer |
 | :---------------- | :------: | ----: |
-| Test        |   Test   | Test |
-|     |    | |
-|     |    | |
-|   **SUM**   |  -  | **0**  |
+| Møte med oppdragsgiver       |   Møte   | 3 |
+|   Ferdigstille dokumenter til møte  |  Arbeid  | 2 |
+|   Dokumentering  |  Dokumentasjon | 3 |
+|  **SUM**   |  -  | **8**  |
 
 ## Uke 5
 
 **Øystein**
 | Aktivitet              | Kategori | Timer |
 | :---------------- | :------: | ----: |
-| Test        |   Test   | Test |
-|     |    | |
-|     |    | |
-|  **SUM**   |  -  | **0**  |
+| Ferdigstille forprosjektsplan  |   Arbeid   | 3 |
+|   Møte med veileder  |  Møte  | 1 |
+|   Begynne å programmere frontend utifra wireframes og tilbakemeldinger |  Koding  | 6 |
+|  **SUM**   |  -  | **10**  |
 
 **Henrik**
 | Aktivitet              | Kategori | Timer |
 | :---------------- | :------: | ----: |
-| Test        |   Test   | Test |
-|     |    | |
-|     |    | |
-|   **SUM**   |  -  | **0**  |
+| Ferdigstille forprosjektsplan  |   Arbeid   | 4 |
+|   Møte med veileder  |  Møte  | 1 |
+|   Begynne å programmere frontend utifra wireframes og tilbakemeldinger |  Koding  | 6 |
+|  **SUM**   |  -  | **11**  |
 
 ## Uke 6
 
 **Øystein**
 | Aktivitet              | Kategori | Timer |
 | :---------------- | :------: | ----: |
-| Test        |   Test   | Test |
-|     |    | |
-|     |    | |
-|  **SUM**   |  -  | **0**  |
+| Tabell    |   Koding   | 10 |
+|   Generell oppsett av vue og git  |   Koding |2 |
+|  **SUM**   |  -  | **12**  |
 
 **Henrik**
 | Aktivitet              | Kategori | Timer |
 | :---------------- | :------: | ----: |
-| Test        |   Test   | Test |
-|     |    | |
-|     |    | |
-|   **SUM**   |  -  | **0**  |
+| Navigasjons logikk     |   Koding   | 8 |
+|   Generell oppsett av vue og git  |  Koding  | 2|
+|   **SUM**   |  -  | **10**  |
 
 ## Uke 7
 
 **Øystein**
 | Aktivitet              | Kategori | Timer |
 | :---------------- | :------: | ----: |
-| Test        |   Test   | Test |
-|     |    | |
-|     |    | |
-|  **SUM**   |  -  | **0**  |
+| Tabell, styling   |   Koding   | 10 |
+|  **SUM**   |  -  | **10**  |
 
 **Henrik**
 | Aktivitet              | Kategori | Timer |
 | :---------------- | :------: | ----: |
-| Test        |   Test   | Test |
-|     |    | |
-|     |    | |
-|   **SUM**   |  -  | **0**  |
+| Weather-widgets, map-modal, styling       |   Koding   | 10 |
+|   **SUM**   |  -  | **10**  |
 
 ## Uke 8
 
 **Øystein**
 | Aktivitet              | Kategori | Timer |
 | :---------------- | :------: | ----: |
-| Test        |   Test   | Test |
-|     |    | |
-|     |    | |
-|  **SUM**   |  -  | **0**  |
+|      Programmering   |   Koding   | 10 |
+|  Møte med veileder fra bedrift   |  Møte  | 2 |
+|  **SUM**   |  -  | **12**  |
 
 **Henrik**
 | Aktivitet              | Kategori | Timer |
 | :---------------- | :------: | ----: |
-| Test        |   Test   | Test |
-|     |    | |
-|     |    | |
-|   **SUM**   |  -  | **0**  |
+|      Programmering   |   Koding   | 9 |
+|  Møte med veileder fra bedrift   |  Møte  | 2 |
+|  **SUM**   |  -  | **11**  |
 
 ## Uke 9
 
@@ -168,10 +160,10 @@
 **Henrik**
 | Aktivitet              | Kategori | Timer |
 | :---------------- | :------: | ----: |
-| Test        |   Test   | Test |
-|     |    | |
-|     |    | |
-|   **SUM**   |  -  | **0**  |
+| Research av element plus |   Research   | 4 |
+|  Bugfixing   |  koding  | 3|
+|   Endre komponenter til element plus  | Koding   | 3 |
+|   **SUM**   |  -  | **10**  |
 
 ## Uke 10
 
@@ -182,7 +174,9 @@
 |   Justering av tabell  |  Koding  |1 |
 |   Research av AG-Grid og firebase  | Research   | 1|
 |   Dokumentering av arbeid  |  Dokumentering  | 1|
-|  **SUM**   |  -  | **5**  |
+|   Arkiv og bok component  |  koding  | 8|
+
+|  **SUM**   |  -  | **13**  |
 
 **Henrik**
 | Aktivitet              | Kategori | Timer |
@@ -190,25 +184,24 @@
 | Installering av firebase        |   Koding   | 2 |
 |  Research av firebase og element plus   |  Research  |2 |
 |   Programmering  |  Koding  |3 |
-|   **SUM**   |  -  | **7**  |
+|   Dokumentering av arbeid  |  Dokumentering  | 1|
+|   Programmering  |  koding  | 8|
+|   **SUM**   |  -  | **16**  |
 
 ## Uke 11
 
 **Øystein**
 | Aktivitet              | Kategori | Timer |
 | :---------------- | :------: | ----: |
-| Test        |   Test   | Test |
-|     |    | |
-|     |    | |
-|  **SUM**   |  -  | **0**  |
+|  Bok component     |   Koding   | 7 |
+|  **SUM**   |  -  | **7**  |
 
 **Henrik**
 | Aktivitet              | Kategori | Timer |
 | :---------------- | :------: | ----: |
-| Test        |   Test   | Test |
-|     |    | |
-|     |    | |
-|   **SUM**   |  -  | **0**  |
+| Dashboard        |   Koding   | 4 |
+|  Firebase add guest   | Koding   |3 |
+|   **SUM**   |  -  | **7**  |
 
 ## Uke 12
 
