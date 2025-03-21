@@ -11,7 +11,7 @@
 | 9                | 24.02-02.03 | 14      | 10      | 24               |
 | 10               | 03.03-09.03 | 13       | 16      | 29               |
 | 11               | 10.03-16.03 | 7       | 7      | 14                |
-| 12               | 17.03-23.03 | 0       | 12      | 0                |
+| 12               | 17.03-23.03 | 14       | 12      | 26                |
 | 13               | 24.03-30.03 | 0       | 0      | 0                |
 | 14               | 31.03-06.04 | 0       | 0      | 0                |
 | 15               | 07.04-13.04 | 0       | 0      | 0                |
@@ -208,10 +208,11 @@
 **Øystein**
 | Aktivitet              | Kategori | Timer |
 | :---------------- | :------: | ----: |
-| Test        |   Test   | Test |
-|     |    | |
-|     |    | |
-|  **SUM**   |  -  | **0**  |
+| Møte med veileder        |   Møte   | 1 |
+|  Presentasjon   |  Presentasjon  | 1 |
+|   Dokumentering  |  Dokumentering  | 4 |
+|   Bok komponent  |  Koding  | 8|
+|   **SUM**   |  -  | **14**  |
 
 **Henrik**
 | Aktivitet              | Kategori | Timer |
