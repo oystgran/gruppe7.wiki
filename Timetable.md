@@ -305,7 +305,7 @@
 | :---------------- | :------: | ----: |
 | Bok       |   Koding   | 12 |
 |  Modal   |  Koding  | 6 |
-|  Raport   | Dokumentasjon   | 6 |
+|  Rapport   | Dokumentasjon   | 6 |
 |  **SUM**   |  -  | **24**  |
 
 **Henrik**
