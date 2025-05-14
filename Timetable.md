@@ -175,8 +175,7 @@
 |   Research av AG-Grid og firebase  | Research   | 1|
 |   Dokumentering av arbeid  |  Dokumentering  | 1|
 |   Arkiv og bok component  |  koding  | 8|
-
-|  **SUM**   |  -  | **13**  |
+|  **SUM**   |  -  | **13** |
 
 **Henrik**
 | Aktivitet              | Kategori | Timer |
@@ -244,108 +243,97 @@
 **Øystein**
 | Aktivitet              | Kategori | Timer |
 | :---------------- | :------: | ----: |
-| Test        |   Test   | Test |
-|     |    | |
-|     |    | |
-|  **SUM**   |  -  | **0**  |
+|    Modal    |   Koding   | 20 |
+|  **SUM**   |  -  | **20**  |
 
 **Henrik**
 | Aktivitet              | Kategori | Timer |
 | :---------------- | :------: | ----: |
-| Test        |   Test   | Test |
-|     |    | |
-|     |    | |
-|   **SUM**   |  -  | **0**  |
+| Håndtere gjester og design i kart    |   Koding   | 20 |
+|   **SUM**   |  -  | **20**  |
 
 ## Uke 15
 
 **Øystein**
 | Aktivitet              | Kategori | Timer |
 | :---------------- | :------: | ----: |
-| Test        |   Test   | Test |
-|     |    | |
-|     |    | |
-|  **SUM**   |  -  | **0**  |
+|    Arkiv     |   Koding   | 24 |
+|  **SUM**   |  -  | **24**  |
 
 **Henrik**
 | Aktivitet              | Kategori | Timer |
 | :---------------- | :------: | ----: |
-| Test        |   Test   | Test |
-|     |    | |
-|     |    | |
-|   **SUM**   |  -  | **0**  |
+| Test        |   Koding   | 18 |
+|   Rapport  |  Dokumentasjon  | 6 |
+|   **SUM**   |  -  | **24**  |
 
 ## Uke 16
 
 **Øystein**
 | Aktivitet              | Kategori | Timer |
 | :---------------- | :------: | ----: |
-| Test        |   Test   | Test |
+| Arkiv og store      |   Koding   | 12 |
+|   Migrasjon av backend fra Firebae Til PostgreSQL  |  Kurs  | 5 |
 |     |    | |
-|     |    | |
-|  **SUM**   |  -  | **0**  |
+|  **SUM**   |  -  | **17**  |
 
 **Henrik**
 | Aktivitet              | Kategori | Timer |
 | :---------------- | :------: | ----: |
-| Test        |   Test   | Test |
+|     Store, backend og postgreSQL  |   Kurs   | 3 |
 |     |    | |
 |     |    | |
-|   **SUM**   |  -  | **0**  |
+|   **SUM**   |  -  | **3**  |
 
 ## Uke 17
 
 **Øystein**
 | Aktivitet              | Kategori | Timer |
 | :---------------- | :------: | ----: |
-| Test        |   Test   | Test |
-|     |    | |
-|     |    | |
-|  **SUM**   |  -  | **0**  |
+| Migrere fra Firebase til PostgreSQL        |   Koding   | 24 |
+|   Node.js, postgreSQL, Docker  |  Kurs  | 6|
+
+|  **SUM**   |  -  | **30**  |
 
 **Henrik**
 | Aktivitet              | Kategori | Timer |
 | :---------------- | :------: | ----: |
-| Test        |   Test   | Test |
-|     |    | |
-|     |    | |
-|   **SUM**   |  -  | **0**  |
+| Migrere fra Firebase til PostgreSQL        |   Koding   | 24 |
+|   Node.js, postgreSQL, Docker  |  Kurs  | 6|
+|   **SUM**   |  -  | **30**  |
 
 ## Uke 18
 
 **Øystein**
 | Aktivitet              | Kategori | Timer |
 | :---------------- | :------: | ----: |
-| Test        |   Test   | Test |
-|     |    | |
-|     |    | |
-|  **SUM**   |  -  | **0**  |
+| Bok       |   Koding   | 12 |
+|  Modal   |  Koding  | 6 |
+|  Raport   | Dokumentasjon   | 6 |
+|  **SUM**   |  -  | **24**  |
 
 **Henrik**
 | Aktivitet              | Kategori | Timer |
 | :---------------- | :------: | ----: |
-| Test        |   Test   | Test |
-|     |    | |
-|     |    | |
-|   **SUM**   |  -  | **0**  |
+| Arkiv        |   Koding   | 12 |
+|  Kart   | Koding   | 6 |
+|  Rapport   | Dokumentasjon   | 6 |
+|   **SUM**   |  -  | **24**  |
 
 ## Uke 19
 
 **Øystein**
 | Aktivitet              | Kategori | Timer |
 | :---------------- | :------: | ----: |
-| Test        |   Test   | Test |
-|     |    | |
-|     |    | |
-|  **SUM**   |  -  | **0**  |
+|     Store, arkiv, bok    |   Koding   | 24 |
+|  **SUM**   |  -  | **24**  |
 
 **Henrik**
 | Aktivitet              | Kategori | Timer |
 | :---------------- | :------: | ----: |
-| Test        |   Test   | Test |
-|     |    | |
-|     |    | |
-|   **SUM**   |  -  | **0**  |
+| Rapport        |   Dokumentasjon   | 20 |
+|  Design  |  Kode  | 2 |
+|   **SUM**   |  -  | **22**  |
 
 ## Uke 20
 
