@@ -347,3 +347,6 @@
 |  Rapport   |  Dokumentasjon  | 30 |
 |   Bug-fiksing  |  Koding  | 5 |
 |   **SUM**   |  -  | **35**  |
+
+
+_Timene brukt i tabellen er veiledende og dekker ikke alle timene benyttet på prosjektet._
