@@ -330,25 +330,7 @@
 |  Design  |  Kode  | 2 |
 |   **SUM**   |  -  | **22**  |
 
-## Uke 20
-
-**Øystein**
-| Aktivitet              | Kategori | Timer |
-| :---------------- | :------: | ----: |
-| Test        |   Test   | Test |
-|     |    | |
-|     |    | |
-|  **SUM**   |  -  | **0**  |
-
-**Henrik**
-| Aktivitet              | Kategori | Timer |
-| :---------------- | :------: | ----: |
-| Test        |   Test   | Test |
-|     |    | |
-|     |    | |
-|   **SUM**   |  -  | **0**  |
-
-## Uke 21
+## Uke 20 + 21
 
 **Øystein**
 | Aktivitet              | Kategori | Timer |
