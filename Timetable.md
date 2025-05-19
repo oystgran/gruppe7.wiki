@@ -20,7 +20,7 @@
 | 18               | 28.04-04.05 | 24       | 24      | 48                |
 | 19               | 05.05-11.05 | 24       | 22      | 46                |
 | 20+21            | 12.05-20.05 | 40       | 35      | 75              |
-| **Sum antall timer** |      -       | 278      | 254     | 532               |
+| **Sum antall timer** |      -       | 318      | 289     | 607              |
 
 ## Uke 2
 
@@ -50,7 +50,7 @@
 |  Forprosjektplan   |  Arbeid  | 1 |
 |  Skrive gruppeavtale   | Arbeid   | 1 |
 |   Begynne å skrive forprosjektsrapport  |  Arbeid  | 1 |
-|  **SUM**   |  -  | **0**  |
+|  **SUM**   |  -  | **12**  |
 
 **Henrik**
 | Aktivitet              | Kategori | Timer |
