@@ -19,8 +19,8 @@
 | 17               | 21.04-27.04 | 30       | 30      | 60                |
 | 18               | 28.04-04.05 | 24       | 24      | 48                |
 | 19               | 05.05-11.05 | 24       | 22      | 46                |
-| 20+21            | 12.05-20.05 | 0       | 0      | 0                |
-| **Sum antall timer** |             | 278      | 254     | 532               |
+| 20+21            | 12.05-20.05 | 40       | 35      | 75              |
+| **Sum antall timer** |      -       | 278      | 254     | 532               |
 
 ## Uke 2
 
@@ -335,15 +335,15 @@
 **Øystein**
 | Aktivitet              | Kategori | Timer |
 | :---------------- | :------: | ----: |
-| Test        |   Test   | Test |
-|     |    | |
-|     |    | |
-|  **SUM**   |  -  | **0**  |
+| Deployment        |   Koding   | 9 |
+|  Dokumentasjon   |  Dokumentasjon  | 14 |
+|  Rapport   |  Dokumentasjon  | 8 |
+|  Bug-fiksing   |  Koding  | 9 |
+|  **SUM**   |  -  | **40**  |
 
 **Henrik**
 | Aktivitet              | Kategori | Timer |
 | :---------------- | :------: | ----: |
-| Test        |   Test   | Test |
-|     |    | |
-|     |    | |
-|   **SUM**   |  -  | **0**  |
+|  Rapport   |  Dokumentasjon  | 30 |
+|   Bug-fiksing  |  Koding  | 5 |
+|   **SUM**   |  -  | **35**  |
