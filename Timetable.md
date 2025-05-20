@@ -286,14 +286,14 @@
 **Øystein**
 | Aktivitet              | Kategori | Timer |
 | :---------------- | :------: | ----: |
-| Migrere fra Firebase til PostgreSQL        |   Koding   | 24 |
+| Migrere fra Firebase til Node.js + PostgreSQL        |   Koding   | 24 |
 |   Node.js, postgreSQL, Docker  |  Kurs  | 6|
 |  **SUM**   |  -  | **30**  |
 
 **Henrik**
 | Aktivitet              | Kategori | Timer |
 | :---------------- | :------: | ----: |
-| Migrere fra Firebase til PostgreSQL        |   Koding   | 24 |
+| Migrere fra Firebase til Node.js + PostgreSQL        |   Koding   | 24 |
 |   Node.js, postgreSQL, Docker  |  Kurs  | 6|
 |   **SUM**   |  -  | **30**  |
 
@@ -341,9 +341,9 @@
 | Møter med bedrift |   Møter   | 4 |
 | Brukertesting |   Testing   | 2 |
 |  Dokumentasjon   |  Dokumentasjon  | 6 |
-|  Rapport   |  Dokumentasjon  | 15 |
+|  Rapport   |  Dokumentasjon  | 17 |
 |  Bug-fiksing   |  Koding  | 9 |
-|  **SUM**   |  -  | **40**  |
+|  **SUM**   |  -  | **47**  |
 
 **Henrik**
 | Aktivitet              | Kategori | Timer |
