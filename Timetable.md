@@ -20,7 +20,7 @@
 | 18               | 28.04-04.05 | 24       | 24      | 48                |
 | 19               | 05.05-11.05 | 24       | 22      | 46                |
 | 20+21            | 12.05-20.05 | 40       | 35      | 75              |
-| **Sum antall timer** |      -       | 318      | 289     | 607              |
+| **Sum antall timer** |      -       | 330      | 295     | 625              |
 
 ## Uke 2
 
@@ -272,7 +272,7 @@
 | Aktivitet              | Kategori | Timer |
 | :---------------- | :------: | ----: |
 | Arkiv og store      |   Koding   | 12 |
-|   Migrasjon av backend fra Firebae Til PostgreSQL  |  Kurs  | 5 |
+|   Migrasjon av backend fra Firsebase til Node.js + PostgreSQL  |  Kurs  | 5 |
 |  **SUM**   |  -  | **17**  |
 
 **Henrik**
