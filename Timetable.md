@@ -336,6 +336,7 @@
 | Aktivitet              | Kategori | Timer |
 | :---------------- | :------: | ----: |
 | Deployment        |   Koding   | 9 |
+| Møter med bedrift |   Møter   | 4 |
 |  Dokumentasjon   |  Dokumentasjon  | 14 |
 |  Rapport   |  Dokumentasjon  | 8 |
 |  Bug-fiksing   |  Koding  | 9 |
