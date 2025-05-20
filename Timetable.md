@@ -323,7 +323,8 @@
 | Aktivitet              | Kategori | Timer |
 | :---------------- | :------: | ----: |
 |     Store, arkiv, bok, sikkerhet    |   Koding   | 24 |
-|  **SUM**   |  -  | **24**  |
+| Rapport        |   Dokumentasjon   |3|
+|  **SUM**   |  -  | **27**  |
 
 **Henrik**
 | Aktivitet              | Kategori | Timer |
