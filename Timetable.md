@@ -305,7 +305,9 @@
 | Bok       |   Koding   | 12 |
 |  Modal   |  Koding  | 6 |
 |  Rapport   | Dokumentasjon   | 6 |
-|  **SUM**   |  -  | **24**  |
+|  Møte med bedrift   | Møte | 1 |
+|  Brukertesting   | Testing | 1 |
+|  **SUM**   |  -  | **26**  |
 
 **Henrik**
 | Aktivitet              | Kategori | Timer |
@@ -320,7 +322,7 @@
 **Øystein**
 | Aktivitet              | Kategori | Timer |
 | :---------------- | :------: | ----: |
-|     Store, arkiv, bok    |   Koding   | 24 |
+|     Store, arkiv, bok, sikkerhet    |   Koding   | 24 |
 |  **SUM**   |  -  | **24**  |
 
 **Henrik**
@@ -337,8 +339,9 @@
 | :---------------- | :------: | ----: |
 | Deployment        |   Koding   | 9 |
 | Møter med bedrift |   Møter   | 4 |
-|  Dokumentasjon   |  Dokumentasjon  | 14 |
-|  Rapport   |  Dokumentasjon  | 8 |
+| Brukertesting |   Testing   | 2 |
+|  Dokumentasjon   |  Dokumentasjon  | 6 |
+|  Rapport   |  Dokumentasjon  | 15 |
 |  Bug-fiksing   |  Koding  | 9 |
 |  **SUM**   |  -  | **40**  |
 
@@ -346,8 +349,9 @@
 | Aktivitet              | Kategori | Timer |
 | :---------------- | :------: | ----: |
 |  Rapport   |  Dokumentasjon  | 30 |
+|  Dokumentasjon   |  Dokumentasjon  | 6 |
 |   Bug-fiksing  |  Koding  | 5 |
-|   **SUM**   |  -  | **35**  |
+|   **SUM**   |  -  | **41**  |
 
 
 _Timene brukt i tabellen er veiledende og dekker ikke alle timene benyttet på prosjektet._
